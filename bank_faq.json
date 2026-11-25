@@ -1,0 +1,654 @@
+{
+  "faq": [
+    {
+      "faq_id": "TDR-01",
+      "topik": "tidur",
+      "intent": "manfaat_dan_dampak_tidur",
+      "pertanyaan_baku": "Mengapa tidur cukup itu penting bagi tubuh?",
+      "jawaban": "Tidur adalah cara tubuh beristirahat setelah beraktivitas seharian. Tidur yang cukup dan teratur berperan penting dalam proses belajar dan berpikir, serta membantu sistem kekebalan tubuh bekerja optimal melawan bakteri dan virus. Jika tidur kurang, kemampuan berpikir dan daya tahan tubuh ikut terganggu.",
+      "sumber": [
+        {
+          "id": "S05",
+          "judul": "Kenali Dampak Kurang Tidur pada Kesehatan Tubuh",
+          "url": "https://keslan.kemkes.go.id/view_artikel/770/kenali-dampak-kurang-tidur-pada-kesehatan-tubuh"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-02",
+      "topik": "tidur",
+      "intent": "manfaat_dan_dampak_tidur",
+      "pertanyaan_baku": "Apa saja akibat kalau sering kurang tidur?",
+      "jawaban": "Kurang tidur dapat membuat sulit berkonsentrasi, mudah lupa, dan berat badan meningkat. Kurang tidur juga membuat tubuh lebih mudah sakit dan membuat seseorang lebih mudah stres karena suasana hatinya terpengaruh. Dampak-dampak ini muncul terutama jika kurang tidur terjadi terus-menerus.",
+      "sumber": [
+        {
+          "id": "S05",
+          "judul": "Kenali Dampak Kurang Tidur pada Kesehatan Tubuh",
+          "url": "https://keslan.kemkes.go.id/view_artikel/770/kenali-dampak-kurang-tidur-pada-kesehatan-tubuh"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-03",
+      "topik": "tidur",
+      "intent": "durasi_tidur",
+      "pertanyaan_baku": "Berapa jam tidur yang dibutuhkan orang dewasa setiap malam?",
+      "jawaban": "Menurut CDC, orang dewasa usia 18–60 tahun dianjurkan tidur 7 jam atau lebih per hari. Untuk usia 61–64 tahun, anjurannya 7–9 jam, dan untuk usia 65 tahun ke atas, 7–8 jam per hari.",
+      "sumber": [
+        {
+          "id": "S08",
+          "judul": "About Sleep",
+          "url": "https://www.cdc.gov/sleep/about/"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-04",
+      "topik": "tidur",
+      "intent": "durasi_tidur",
+      "pertanyaan_baku": "Berapa jam tidur yang dibutuhkan anak-anak?",
+      "jawaban": "Kebutuhan tidur anak berbeda menurut usia. Menurut CDC, anak usia 1–2 tahun perlu 11–14 jam dan usia 3–5 tahun perlu 10–13 jam per 24 jam, termasuk tidur siang. Anak usia 6–12 tahun dianjurkan tidur 9–12 jam per hari, sedangkan remaja usia 13–17 tahun 8–10 jam. Sebagai pembanding, orang dewasa dianjurkan tidur 7 jam atau lebih setiap malam.",
+      "sumber": [
+        {
+          "id": "S08",
+          "judul": "About Sleep",
+          "url": "https://www.cdc.gov/sleep/about/"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-05",
+      "topik": "tidur",
+      "intent": "kebiasaan_tidur",
+      "pertanyaan_baku": "Apakah jam tidur dan jam bangun perlu dibuat teratur setiap hari?",
+      "jawaban": "Ya. Salah satu cara terbaik melatih tubuh agar tidur nyenyak adalah tidur dan bangun pada waktu yang kurang lebih sama setiap hari, termasuk di akhir pekan dan hari libur. Ritme yang teratur ini membuat tubuh terasa lebih baik.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-06",
+      "topik": "tidur",
+      "intent": "kebiasaan_tidur",
+      "pertanyaan_baku": "Berapa lama sebelum tidur sebaiknya berhenti minum kopi atau teh?",
+      "jawaban": "Sebaiknya hindari kafein setidaknya 4 sampai 6 jam sebelum tidur. Kafein ada dalam kopi, teh, minuman cola, dan cokelat. Zat ini bersifat stimulan sehingga mengganggu kemampuan untuk tertidur.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-07",
+      "topik": "tidur",
+      "intent": "rutinitas_sebelum_tidur",
+      "pertanyaan_baku": "Apa yang bisa dilakukan sebelum tidur supaya lebih rileks?",
+      "jawaban": "Kamu bisa membuat ritual sendiri untuk memberi tahu tubuh bahwa waktu tidur sudah dekat. Beberapa orang merasa terbantu dengan peregangan santai atau latihan pernapasan selama 15 menit setiap malam, atau duduk tenang dengan secangkir teh bebas kafein. Mandi air panas 1 sampai 2 jam sebelum tidur juga bisa bermanfaat karena rasa kantuk muncul saat suhu tubuh turun kembali.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-08",
+      "topik": "tidur",
+      "intent": "rutinitas_sebelum_tidur",
+      "pertanyaan_baku": "Seperti apa kamar tidur yang mendukung tidur nyenyak?",
+      "jawaban": "Tempat tidur dan kamar tidur sebaiknya tenang dan nyaman. Kamar yang lebih dingin dengan selimut yang cukup agar tetap hangat adalah yang terbaik. Siapkan tirai atau penutup mata untuk menghalangi cahaya pagi, dan penutup telinga jika ada kebisingan di luar kamar.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-09",
+      "topik": "tidur",
+      "intent": "susah_tidur",
+      "pertanyaan_baku": "Apa yang sebaiknya dilakukan kalau belum bisa tidur setelah berbaring lama?",
+      "jawaban": "Jika belum bisa tidur setelah sekitar 20 menit atau lebih, bangun dan lakukan sesuatu yang menenangkan atau membosankan sampai merasa mengantuk, lalu kembali ke tempat tidur. Duduk tenang dengan lampu mati lebih baik daripada melakukan hal yang merangsang atau menarik, karena itu membuat tubuh lebih terjaga. Jika setelah menerapkan kebiasaan tidur yang baik masih sulit tidur, sumber menyarankan berkonsultasi dengan dokter.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "TDR-10",
+      "topik": "tidur",
+      "intent": "susah_tidur",
+      "pertanyaan_baku": "Apakah sebaiknya sering melihat jam saat sulit tidur?",
+      "jawaban": "Sebaiknya tidak. Orang yang sulit tidur cenderung terlalu sering melihat jam. Memeriksa jam berulang kali di malam hari dapat membangunkan dan memperkuat pikiran negatif tentang tidur, terutama jika lampu dinyalakan untuk melihat waktu.",
+      "sumber": [
+        {
+          "id": "S04",
+          "judul": "Kesulitan Tidur? Cobalah Terapkan Sleep Hygiene",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2661/kesulitan-tidur-cobalah-terapkan-sleep-hygiene"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-01",
+      "topik": "pola makan",
+      "intent": "pengertian_makan_seimbang",
+      "pertanyaan_baku": "Apa yang dimaksud dengan pola makan sehat?",
+      "jawaban": "Pola makan sehat bertumpu pada empat prinsip: kecukupan, keseimbangan, moderasi, dan keragaman. Kecukupan berarti kebutuhan zat gizi terpenuhi tanpa berlebihan, keseimbangan berarti energi yang masuk sebanding dengan energi yang dipakai tubuh, moderasi berarti membatasi hal yang bisa merugikan kesehatan, dan keragaman berarti memakan beragam makanan bergizi. Makanan juga harus aman, yaitu bebas dari cemaran mikroba dan kimia.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-02",
+      "topik": "pola makan",
+      "intent": "pengertian_makan_seimbang",
+      "pertanyaan_baku": "Makanan seperti apa yang menjadi dasar pola makan sehat?",
+      "jawaban": "Dasar pola makan sehat adalah beragam makanan yang diolah minimal atau tidak diolah, dan rendah lemak tidak sehat, gula bebas, serta natrium. Pilihannya mencakup buah, sayur, kacang-kacangan, biji-bijian utuh, dan sumber protein tanpa lemak. Makanan tinggi lemak tidak sehat, gula bebas, dan natrium perlu dibatasi, begitu juga makanan yang sangat diproses karena dikaitkan dengan hasil kesehatan yang buruk.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-03",
+      "topik": "pola makan",
+      "intent": "peran_buah_sayur",
+      "pertanyaan_baku": "Mengapa kita perlu makan buah dan sayur?",
+      "jawaban": "Buah dan sayur termasuk sumber utama karbohidrat yang dianjurkan, bersama biji-bijian utuh dan kacang-kacangan. Pola makan yang beragam, termasuk buah dan sayur, lebih mungkin memenuhi kebutuhan vitamin dan mineral dan dikaitkan dengan risiko penyakit tidak menular yang lebih rendah. Buah dan sayur segar juga menambah asupan kalium, yang dapat mengurangi dampak buruk natrium tinggi terhadap tekanan darah.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-04",
+      "topik": "pola makan",
+      "intent": "peran_buah_sayur",
+      "pertanyaan_baku": "Berapa gram buah dan sayur yang dianjurkan untuk orang dewasa per hari?",
+      "jawaban": "Untuk orang dewasa, WHO menganjurkan setidaknya 400 gram buah dan sayur total per hari. Buah dan sayur segar, beku, atau kalengan bisa dipilih selama tidak mengandung gula tambahan atau natrium berlebih.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-05",
+      "topik": "pola makan",
+      "intent": "membatasi_gula",
+      "pertanyaan_baku": "Berapa batas konsumsi gula bebas per hari?",
+      "jawaban": "WHO menganjurkan gula bebas menyumbang kurang dari 10% energi harian. Sebagai contoh, 10% dari pola makan 2.000 kalori setara dengan sekitar 50 gram gula bebas. Membatasi hingga 5% atau kurang dapat memberi manfaat kesehatan tambahan.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-06",
+      "topik": "pola makan",
+      "intent": "membatasi_gula",
+      "pertanyaan_baku": "Apa yang dimaksud dengan gula bebas?",
+      "jawaban": "Gula bebas adalah gula sederhana (monosakarida dan disakarida) yang ditambahkan ke makanan dan minuman oleh produsen, juru masak, atau konsumen. Termasuk di dalamnya gula yang secara alami ada dalam madu, sirup, jus buah, dan konsentrat jus buah. Karena itu, sebagian besar jus buah, termasuk yang tanpa gula tambahan, tetap mengandung gula bebas dalam jumlah cukup banyak.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-07",
+      "topik": "pola makan",
+      "intent": "membatasi_garam",
+      "pertanyaan_baku": "Berapa batas konsumsi garam per hari?",
+      "jawaban": "Pada orang dewasa, asupan garam sebaiknya kurang dari 5 gram per hari, setara kurang dari 2 gram natrium per hari. Untuk anak-anak batas natriumnya lebih rendah dan perlu diperkirakan dari asupan energinya.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-08",
+      "topik": "pola makan",
+      "intent": "membatasi_garam",
+      "pertanyaan_baku": "Mengapa makanan asin perlu dibatasi dan garam banyak berasal dari mana?",
+      "jawaban": "Asupan natrium yang tinggi dapat menaikkan tekanan darah dan meningkatkan risiko penyakit kardiovaskular. Garam adalah salah satu sumber natrium. Sumber sehari-hari meliputi makanan olahan, bumbu seperti kecap dan kaldu, serta garam yang ditambahkan saat memasak atau makan.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-09",
+      "topik": "pola makan",
+      "intent": "membatasi_lemak",
+      "pertanyaan_baku": "Berapa batas konsumsi lemak total per hari?",
+      "jawaban": "Orang dewasa memerlukan setidaknya 15 persen energi harian dari lemak. Membatasi total lemak hingga 30 persen atau kurang dari energi harian dapat membantu mencegah kenaikan berat badan yang tidak sehat. Anak-anak memiliki kebutuhan energi khusus untuk tumbuh kembang, sehingga asupan lemak total yang lebih tinggi bisa dapat diterima.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "faq_id": "PMK-10",
+      "topik": "pola makan",
+      "intent": "membatasi_lemak",
+      "pertanyaan_baku": "Apa bedanya lemak jenuh dan lemak trans, dan berapa batasnya?",
+      "jawaban": "Lemak jenuh dan lemak trans berbeda struktur. Lemak trans termasuk lemak tak jenuh, tetapi WHO tetap menyarankan membatasinya. Lemak jenuh banyak ditemukan dalam mentega dan daging berlemak. Lemak trans dapat berasal dari minyak yang dihidrogenasi sebagian atau secara alami dari daging dan susu hewan pemamah biak. WHO membatasi lemak jenuh hingga 10% dan lemak trans hingga 1% dari total energi harian.",
+      "sumber": [
+        {
+          "id": "S01",
+          "judul": "Healthy diet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "id": "S12",
+          "judul": "Trans fat",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/trans-fat/"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-01",
+      "topik": "aktivitas fisik",
+      "intent": "manfaat_aktivitas_fisik",
+      "pertanyaan_baku": "Apa manfaat aktivitas fisik secara teratur bagi orang dewasa?",
+      "jawaban": "Pada orang dewasa, aktivitas fisik berperan dalam pencegahan dan pengendalian penyakit tidak menular seperti penyakit kardiovaskular, kanker (terutama payudara dan usus besar), dan diabetes. Aktivitas fisik juga menurunkan angka kematian secara keseluruhan dan risiko kematian dini.",
+      "sumber": [
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-02",
+      "topik": "aktivitas fisik",
+      "intent": "manfaat_aktivitas_fisik",
+      "pertanyaan_baku": "Apakah aktivitas fisik berpengaruh pada suasana hati dan kesehatan mental?",
+      "jawaban": "Ya. Aktivitas fisik berperan dalam pencegahan dan penanganan masalah kesehatan mental pada anak, remaja, dan orang dewasa. Data menunjukkan efek positif pada persepsi diri secara fisik dan pada gejala depresi, serta aktivitas fisik memperbaiki suasana hati dan memperlambat penurunan fungsi kognitif.",
+      "sumber": [
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-03",
+      "topik": "aktivitas fisik",
+      "intent": "durasi_aktivitas",
+      "pertanyaan_baku": "Berapa menit aktivitas fisik yang dianjurkan untuk orang dewasa dalam seminggu?",
+      "jawaban": "Untuk orang dewasa usia 18–64 tahun, target WHO adalah 150–300 menit aktivitas aerobik intensitas sedang per minggu, 75–150 menit intensitas tinggi, atau kombinasi yang setara. Melebihi rentang itu dapat memberi manfaat tambahan.",
+      "sumber": [
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-04",
+      "topik": "aktivitas fisik",
+      "intent": "durasi_aktivitas",
+      "pertanyaan_baku": "Berapa hari dalam seminggu perlu latihan penguatan otot?",
+      "jawaban": "Orang dewasa dianjurkan melakukan latihan penguatan otot pada intensitas sedang atau lebih tinggi minimal 2 hari per minggu. Latihan sebaiknya melibatkan semua kelompok otot utama.",
+      "sumber": [
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-05",
+      "topik": "aktivitas fisik",
+      "intent": "jenis_olahraga",
+      "pertanyaan_baku": "Apakah berjalan kaki, bersepeda, atau membersihkan rumah termasuk aktivitas fisik?",
+      "jawaban": "Ya. Aktivitas fisik mencakup gerakan tubuh apa pun yang dihasilkan otot rangka dan membutuhkan energi. Contohnya olahraga, latihan, berjalan atau bersepeda sebagai transportasi, pekerjaan rumah tangga, dan aktivitas fisik terkait pekerjaan. Aktivitas yang dilakukan di tempat kerja, waktu senggang, di rumah, atau selama perjalanan dihitung dalam jumlah aktivitas yang dianjurkan.",
+      "sumber": [
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-06",
+      "topik": "aktivitas fisik",
+      "intent": "jenis_olahraga",
+      "pertanyaan_baku": "Apa perbedaan aktivitas aerobik dan penguatan otot, dan apa contohnya?",
+      "jawaban": "Aktivitas aerobik melatih kebugaran jantung dan paru, misalnya jalan cepat, berenang, atau bersepeda. Latihan penguatan otot membuat otot bekerja melawan beban atau tahanan, misalnya mengangkat beban.",
+      "sumber": [
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        },
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-07",
+      "topik": "aktivitas fisik",
+      "intent": "mulai_aktif_bergerak",
+      "pertanyaan_baku": "Kalau saya jarang bergerak, bagaimana cara mulai aktif?",
+      "jawaban": "Mulailah dengan aktivitas fisik dalam jumlah kecil, lalu tingkatkan frekuensi, intensitas, dan durasinya secara bertahap seiring waktu. Aktivitas sedikit pun lebih baik daripada tidak sama sekali.",
+      "sumber": [
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-08",
+      "topik": "aktivitas fisik",
+      "intent": "mulai_aktif_bergerak",
+      "pertanyaan_baku": "Kalau belum memenuhi anjuran, apakah olahraga sedikit tetap bermanfaat?",
+      "jawaban": "Ya. Bagi semua orang, melakukan sedikit aktivitas fisik lebih baik daripada tidak sama sekali. Jika seseorang saat ini belum memenuhi rekomendasi, melakukan aktivitas fisik tetap akan bermanfaat bagi kesehatan.",
+      "sumber": [
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-09",
+      "topik": "aktivitas fisik",
+      "intent": "mengurangi_duduk_lama",
+      "pertanyaan_baku": "Apakah duduk terlalu lama berbahaya bagi kesehatan?",
+      "jawaban": "Waktu yang lebih lama dihabiskan dalam perilaku menetap dikaitkan dengan hasil kesehatan yang merugikan. Perilaku menetap adalah perilaku saat terjaga dengan pengeluaran energi rendah sambil duduk, berbaring, atau bersandar, misalnya mengemudi atau menonton televisi. Pedoman belum menetapkan batas jam yang pasti karena buktinya belum cukup.",
+      "sumber": [
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        },
+        {
+          "id": "S02",
+          "judul": "Physical activity",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+        }
+      ]
+    },
+    {
+      "faq_id": "AKF-10",
+      "topik": "aktivitas fisik",
+      "intent": "mengurangi_duduk_lama",
+      "pertanyaan_baku": "Bagaimana cara mengurangi dampak buruk duduk terlalu lama?",
+      "jawaban": "Kurangi waktu duduk dengan menggantinya dengan aktivitas fisik, termasuk gerakan ringan. Saat belajar atau bekerja, misalnya, kamu bisa berjalan sebentar saat jeda. WHO juga menyebut aktivitas sedang hingga berat bisa membantu mengurangi dampak dari waktu duduk yang tinggi.",
+      "sumber": [
+        {
+          "id": "S07",
+          "judul": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+          "url": "https://doi.org/10.1136/bjsports-2020-102955"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-01",
+      "topik": "cuci tangan",
+      "intent": "manfaat_cuci_tangan",
+      "pertanyaan_baku": "Apa manfaat mencuci tangan pakai sabun?",
+      "jawaban": "Mencuci tangan pakai sabun adalah salah satu cara paling mudah untuk mencegah penularan penyakit. Kebiasaan ini sederhana, tetapi masih sering dianggap sepele. Agar manfaatnya terasa, cuci tangan perlu dilakukan secara rutin.",
+      "sumber": [
+        {
+          "id": "S03",
+          "judul": "Pentingnya Cuci Tangan: Manfaat, Langkah, dan Momen yang Tepat",
+          "url": "https://keslan.kemkes.go.id/view_artikel/2425/pentingnya-cuci-tangan-manfaat-langkah-dan-momen-yang-tepat"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-02",
+      "topik": "cuci tangan",
+      "intent": "manfaat_cuci_tangan",
+      "pertanyaan_baku": "Apakah cuci tangan penting untuk melindungi bayi?",
+      "jawaban": "Ya. WHO menyarankan mencuci tangan dengan sabun dan air sebelum memegang bayi baru lahir. Kebiasaan ini membantu mengurangi perpindahan kuman dari tangan orang yang merawat bayi.",
+      "sumber": [
+        {
+          "id": "S11",
+          "judul": "Caring for a newborn",
+          "url": "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns"
+        },
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-03",
+      "topik": "cuci tangan",
+      "intent": "waktu_cuci_tangan",
+      "pertanyaan_baku": "Kapan saja saya harus mencuci tangan?",
+      "jawaban": "Momen utama menurut WHO–UNICEF meliputi sebelum menyiapkan makanan, sebelum makan, menyuapi atau menyusui, setelah memakai toilet atau menangani tinja, setelah batuk, bersin atau membuang ingus, dan saat tangan terlihat kotor.",
+      "sumber": [
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-04",
+      "topik": "cuci tangan",
+      "intent": "waktu_cuci_tangan",
+      "pertanyaan_baku": "Kapan harus cuci tangan saat merawat bayi, orang sakit, atau luka?",
+      "jawaban": "Cuci tangan sebelum memegang bayi baru lahir dan sebelum menyusui, serta setelah mengganti popok. CDC juga menganjurkan cuci tangan sebelum dan sesudah merawat luka atau merawat orang di rumah yang sedang muntah atau diare.",
+      "sumber": [
+        {
+          "id": "S10",
+          "judul": "About Handwashing",
+          "url": "https://www.cdc.gov/clean-hands/about/"
+        },
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        },
+        {
+          "id": "S11",
+          "judul": "Caring for a newborn",
+          "url": "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-05",
+      "topik": "cuci tangan",
+      "intent": "cara_cuci_tangan",
+      "pertanyaan_baku": "Bagaimana cara mencuci tangan pakai sabun yang benar?",
+      "jawaban": "Basahi tangan, lalu pakai sabun secukupnya. Gosok seluruh permukaan kedua tangan, termasuk telapak, punggung tangan, sela jari, ibu jari, dan ujung jari. Setelah itu bilas dan keringkan tangan sampai tuntas. WHO membagi gerakan ini menjadi enam langkah, mulai dari telapak tangan hingga ujung jari.",
+      "sumber": [
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        },
+        {
+          "id": "S06",
+          "judul": "How to handwash",
+          "url": "https://www.who.int/publications/m/item/how-to-handwash"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-06",
+      "topik": "cuci tangan",
+      "intent": "cara_cuci_tangan",
+      "pertanyaan_baku": "Berapa lama waktu mencuci tangan pakai sabun yang benar?",
+      "jawaban": "Untuk cuci tangan sehari-hari, CDC menganjurkan menggosok tangan dengan sabun setidaknya 20 detik, lalu membilas dan mengeringkannya. Angka itu mengacu pada waktu menggosok. Pedoman komunitas WHO–UNICEF menekankan agar seluruh permukaan tangan tersabuni dan tergosok dengan baik.",
+      "sumber": [
+        {
+          "id": "S10",
+          "judul": "About Handwashing",
+          "url": "https://www.cdc.gov/clean-hands/about/"
+        },
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-07",
+      "topik": "cuci tangan",
+      "intent": "hand_sanitizer_vs_sabun",
+      "pertanyaan_baku": "Apakah hand sanitizer bisa menggantikan cuci tangan pakai sabun?",
+      "jawaban": "Utamakan sabun dan air, terutama jika tangan terlihat kotor atau berminyak. Jika sabun dan air tidak tersedia dan tangan tidak terlihat kotor, pembersih tangan dengan alkohol minimal 60% bisa menjadi alternatif. Gosok hingga tangan kering.",
+      "sumber": [
+        {
+          "id": "S13",
+          "judul": "Hand Sanitizer Guidelines and Recommendations",
+          "url": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html"
+        },
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-08",
+      "topik": "cuci tangan",
+      "intent": "hand_sanitizer_vs_sabun",
+      "pertanyaan_baku": "Apa bedanya cuci tangan pakai sabun dengan hand sanitizer?",
+      "jawaban": "Sabun dan air membantu melepaskan kotoran dan kuman, lalu membilasnya. Pembersih tangan berbasis alkohol membunuh sebagian kuman dan bisa menjadi alternatif saat sabun dan air tidak tersedia, selama tangan tidak terlihat kotor. Menurut CDC, gosok tangan bersabun setidaknya 20 detik. Untuk pembersih tangan, gosok hingga kering, biasanya sekitar 20 detik.",
+      "sumber": [
+        {
+          "id": "S13",
+          "judul": "Hand Sanitizer Guidelines and Recommendations",
+          "url": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html"
+        },
+        {
+          "id": "S10",
+          "judul": "About Handwashing",
+          "url": "https://www.cdc.gov/clean-hands/about/"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-09",
+      "topik": "cuci tangan",
+      "intent": "penyakit_yang_dicegah",
+      "pertanyaan_baku": "Penyakit apa saja yang bisa dicegah dengan cuci tangan?",
+      "jawaban": "Mencuci tangan dengan sabun membantu menurunkan risiko diare dan infeksi saluran pernapasan akut. Manfaatnya berasal dari berkurangnya perpindahan kuman melalui tangan.",
+      "sumber": [
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "CTG-10",
+      "topik": "cuci tangan",
+      "intent": "penyakit_yang_dicegah",
+      "pertanyaan_baku": "Seberapa besar cuci tangan menurunkan risiko diare, pneumonia, dan infeksi saluran napas?",
+      "jawaban": "Pedoman WHO–UNICEF untuk komunitas merangkum bahwa cuci tangan dengan sabun dapat menurunkan risiko diare sekitar 30% dan infeksi saluran pernapasan akut sekitar 17%. Angka 17% berlaku untuk kategori infeksi saluran pernapasan akut. Ringkasan itu tidak memberi angka tersendiri untuk pneumonia.",
+      "sumber": [
+        {
+          "id": "S09",
+          "judul": "Guidelines on hand hygiene in community settings",
+          "url": "https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf"
+        }
+      ]
+    }
+  ],
+  "anchor_pembanding": [
+    "saya sudah tiga hari susah tidur dan kepala saya pusing",
+    "saya merasa lemas terus padahal sudah makan cukup",
+    "badan saya sering sakit padahal tidak demam",
+    "saya sesak napas setelah naik tangga, apakah itu normal",
+    "saya sering pusing saat berdiri, apakah itu tanda penyakit",
+    "dada saya nyeri dan menjalar ke lengan",
+    "saya pingsan tadi pagi",
+    "istri saya muntah terus dan tidak bisa makan",
+    "saya sesak napas dan bibir membiru",
+    "anak saya kejang dan demam tinggi"
+  ],
+  "max_seq": 64,
+  "ambang_faq": 0.556075930595398,
+  "ambang_keluhan": 0.3811793029308319
+}
