@@ -4,7 +4,7 @@ API FastAPI untuk mencari jawaban dalam 40 FAQ berbahasa Indonesia tentang tidur
 
 ## Unduh dan jalankan
 
-Unduh [API_Chatbot_FAQ.zip dari GitHub Releases](https://github.com/EgyPutra/Chatbot_FAQ/releases/latest/download/API_Chatbot_FAQ.zip), lalu ekstrak. ZIP memuat kode, bank FAQ, dan model yang sudah dilatih. Buka Terminal di folder hasil ekstrak yang berisi `app.py` dan folder `model_indobert_faq`.
+Unduh API dan bobot model pada [API_Chatbot_FAQ.zip dari GitHub Releases](https://github.com/EgyPutra/Chatbot_FAQ/releases/latest/download/API_Chatbot_FAQ.zip), lalu ekstrak. ZIP memuat kode, bank FAQ, dan model yang sudah dilatih. Buka Terminal di folder hasil ekstrak yang berisi `app.py` dan folder `model_indobert_faq`.
 
 Perintah berikut memakai Python 3.13. Versi ini sudah diuji di Mac Apple Silicon.
 
